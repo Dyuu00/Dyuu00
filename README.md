@@ -6,27 +6,30 @@
 
 Criação de experiências digitais para empresas e agências.
 
-[**Conheça meu portfólio online →**](https://matheusvieiradev.netlify.app/)
+[**Acessar meu portfólio oficial →**](https://matheusvieiradev.netlify.app/)
 
 </div>
 
 ---
 
-## Sobre meu trabalho
-
-Desenvolvo projetos web com foco em apresentação profissional, navegação intuitiva e adaptação a diferentes tamanhos de tela. Meu portfólio reúne conceitos para diferentes segmentos comerciais.
-
 ## Projetos em destaque
 
-| Projeto | Categoria | Proposta |
+| Projeto | O que demonstra | Código-fonte |
 | :--- | :--- | :--- |
-| **Queen of Peppers** | E-commerce | Apresentação e catálogo de produtos. |
-| **Frio Lux** | Landing page | Divulgação de serviços e solicitação de orçamentos. |
-| **Rodrigues Piscina** | Site institucional | Apresentação de serviços e projetos. |
+| **Queen of Peppers** | Catálogo de produtos, seleção de itens e resumo de consulta. | [Ver HTML](projetos/queen-of-peppers/index.html) |
+| **Frio Lux** | Catálogo de equipamentos, seleção de serviços e tipo de atendimento. | [Ver HTML](projetos/frio-lux/index.html) |
+| **Rodrigues Piscina** | Catálogo de serviços, estimativa de área e solicitação de orçamento. | [Ver HTML](projetos/rodrigues-piscina/index.html) |
 
-[Explore as demonstrações no meu site](https://matheusvieiradev.netlify.app/).
+[**Explore as demonstrações interativas no portfólio.**](https://matheusvieiradev.netlify.app/#portfolio)
 
-> Os projetos acima são conceitos demonstrativos de portfólio, não necessariamente trabalhos contratados.
+### Como executar localmente
+
+1. Baixe ou clone este repositório.
+2. Abra o arquivo `index.html` da pasta do projeto desejado em um navegador moderno.
+
+Os projetos utilizam HTML, CSS e JavaScript, com um mecanismo de interface compartilhado e estilos próprios. Os exemplos são independentes e não enviam mensagens, pedidos ou reservas reais. Os dados de contato foram omitidos das versões abertas no GitHub.
+
+> Projetos conceituais demonstrativos, não necessariamente trabalhos contratados. As marcas citadas pertencem aos respectivos titulares.
 
 ## Serviços
 
@@ -43,7 +46,5 @@ Para conhecer meu trabalho e conversar sobre um projeto, acesse meu [portfólio 
 ---
 
 <div align="center">
-
-**Matheus Vieira Dev**
-
+Matheus Vieira Dev
 </div>
