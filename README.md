@@ -16,10 +16,10 @@ Criação de experiências digitais para empresas e agências.
 
 - [Pianta Café](https://matheusvieiradev.netlify.app/projetos/pianta/) — combinação de café e acompanhamento
 - [Bonnapan](https://matheusvieiradev.netlify.app/projetos/bonnapan/) — cesta de padaria
-- [Barbearia Sant’Anna](https://matheusvieiradev.netlify.app/projetos/santanna/) — simulação de horário
-- [Stop 4 Bikes](https://matheusvieiradev.netlify.app/projetos/stop/) — checklist para revisão de bike
+- [Barbearia Sant’Anna](https://matheusvieiradev.netlify.app/projetos/santanna/) — agenda e duração dos serviços
+- [Stop 4 Bikes](https://matheusvieiradev.netlify.app/projetos/stop/) — orçamento de revisão de bike
 
-[Ver o código dos quatro projetos](./remake) · Next.js, Tailwind CSS, GSAP e Lenis.
+[Ver o código dos quatro projetos](./remake) · Next.js, Tailwind CSS, Three.js, GSAP e Lenis.
 
 Demonstrações independentes com imagens geradas por IA. Nenhuma delas envia pedidos ou reservas.
 
