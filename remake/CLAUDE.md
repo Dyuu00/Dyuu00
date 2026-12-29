@@ -1,0 +1,1 @@
+Toda animação de rolagem usa Lenis e toda animação de movimento usa GSAP com ScrollTrigger. Sincronize pelo ticker único do GSAP. Preserve a rolagem nativa de toque, use svh e evite pin em telas curtas e móveis. Respeite prefers-reduced-motion. Entradas e saídas duram no mínimo 0,6 s, com curvas power3 ou expo. Não envie dados reais nas demonstrações.
